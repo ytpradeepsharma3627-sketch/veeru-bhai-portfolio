@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pradeep Sharma | Full Stack Developer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            line-height: 1.6;
+        }
+
+        /* Header Section */
+        header {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            padding: 4rem 2rem;
+            text-align: center;
+            border-bottom: 2px solid #38bdf8;
+        }
+
+        .profile-img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            border: 4px solid #38bdf8;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 0 20px rgba(56, 189, 248, 0.4);
+            object-fit: cover;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: #ffffff;
+            margin-bottom: 0.5rem;
+        }
+
+        .nickname {
+            color: #38bdf8;
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .tagline {
+            font-size: 1.1rem;
+            color: #94a3b8;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Badges / Highlights */
+        .badges-container {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 1rem;
+        }
+
+        .badge {
+            background-color: #ff9800;
+            color: #000;
+            padding: 0.5rem 1rem;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 0.9rem;
+            box-shadow: 0 4px 10px rgba(255, 152, 0, 0.3);
+        }
+
+        .badge.fast {
+            background-color: #00e676;
+        }
+
+        /* Main Content */
+        .container {
+            max-width: 1000px;
+            margin: 3rem auto;
+            padding: 0 1.5rem;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            position: relative;
+            color: #fff;
+        }
+
+        h2::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 4px;
+            background-color: #38bdf8;
+            margin: 8px auto 0 auto;
+            border-radius: 2px;
+        }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .service-card {
+            background-color: #1e293b;
+            padding: 2rem;
+            border-radius: 12px;
+            border: 1px solid #334155;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+            text-align: center;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-color: #38bdf8;
+        }
+
+        .service-card icon {
+            font-size: 2.5rem;
+            display: block;
+            margin-bottom: 1rem;
+        }
+
+        .service-card h3 {
+            margin-bottom: 0.75rem;
+            color: #38bdf8;
+        }
+
+        /* CTA / Contact Section */
+        .contact-section {
+            background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
+            padding: 3rem 2rem;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(3, 105, 161, 0.3);
+        }
+
+        .contact-section h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .phone-btn {
+            display: inline-block;
+            background-color: #ffffff;
+            color: #0369a1;
+            font-size: 1.4rem;
+            font-weight: bold;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            margin-top: 1rem;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        .phone-btn:hover {
+            background-color: #f1f5f9;
+            transform: scale(1.05);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #64748b;
+            font-size: 0.9rem;
+            border-top: 1px solid #1e293b;
+            margin-top: 4rem;
+        }
+
+        /* Responsive Layout */
+        @media (max-width: 600px) {
+            h1 { font-size: 2rem; }
+            .contact-section h3 { font-size: 1.4rem; }
+            .phone-btn { font-size: 1.1rem; padding: 0.8rem 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="https://avatars.githubusercontent.com/u/287160758?v=4&size=64" alt="Pradeep Sharma" class="profile-img">
+        <h1>Pradeep Sharma</h1>
+        <div class="nickname">(Veeru Bhai)</div>
+        <p class="tagline">Full Stack Developer | Professional Web & App Developer</p>
+        
+        <div class="badges-container">
+            <span class="badge">💰 Saste Daamo Mein</span>
+            <span class="badge fast">⚡ Sabse Tej Kaam</span>
+        </div>
+    </header>
+
+    <div class="container">
+        
+        <h2>My Services & Expertise</h2>
+        <div class="services-grid">
+            
+            <div class="service-card">
+                <icon>📱</icon>
+                <h3>Web View Applications</h3>
+                <p>Apni website ko ek mast aur fast Android/iOS Web View Application me convert karwayein.</p>
+            </div>
+
+            <div class="service-card">
+                <icon>🎨</icon>
+                <h3>Frontend Development</h3>
+                <p>HTML5, CSS3, aur modern JavaScript ka use karke ekdum clean aur responsive design.</p>
+            </div>
+
+            <div class="service-card">
+                <icon>⚙️</icon>
+                <h3>Backend & Database</h3>
+                <p>PHP aur modern frameworks ka use karke secure database aur powerful backend logic.</p>
+            </div>
+
+            <div class="service-card">
+                <icon>🚀</icon>
+                <h3>Full Stack Solutions</h3>
+                <p>Design se lekar deployment tak, aapki requirement ke hisab se poora custom software setup.</p>
+            </div>
+
+        </div>
+
+        <div class="contact-section">
+            <h3>Direct Kaam Shuru Karne Ke Liye Call Ya WhatsApp Karein</h3>
+            <p>Best rates aur fastest delivery ki guarantee!</p>
+            <a href="tel:+919720022018" class="phone-btn">📞 Call / WhatsApp: 9720022018</a>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Pradeep Sharma (Veeru Bhai). All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
